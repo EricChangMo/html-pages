@@ -1,0 +1,405 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="'Microsoft JhengHei','Noto Sans TC','PingFang TC',sans-serif">
+<style>
+  *{vector-effect:non-scaling-stroke}
+  .b{fill:none;stroke:#1f5fa8;stroke-width:2.5}
+  .g{fill:none;stroke:#1f8a3c;stroke-width:2.5}
+  .k{fill:none;stroke:#111;stroke-width:2.5}
+  .r{fill:none;stroke:#b0204a;stroke-width:2}
+  .st{fill:#cfd3d6;stroke:#555;stroke-width:1}
+  .dim{fill:none;stroke:#444;stroke-width:0.8}
+  .hid{stroke-dasharray:6 4}
+  .t{font-size:13px;fill:#111}
+  .s{font-size:11px;fill:#111}
+  .dt{font-size:11px;fill:#333}
+  .m{text-anchor:middle}
+  .e{text-anchor:end}
+  .th{font-size:16px;font-weight:bold;fill:#111}
+  .tb{font-size:12px;fill:#333}
+  .tv{font-size:15px;fill:#111}
+  .bl circle{fill:#fff;stroke:#111;stroke-width:1.2}
+  .bl text{font-size:11px;text-anchor:middle;font-weight:bold}
+  .bl line{stroke:#111;stroke-width:0.8}
+  .tbl{font-size:12px;fill:#111}
+</style>
+<defs>
+  <pattern id="carbon" width="24" height="24" patternUnits="userSpaceOnUse">
+    <rect width="24" height="24" fill="#3a3a3a"/><circle cx="6" cy="6" r="3" fill="#777"/><circle cx="18" cy="16" r="3" fill="#666"/>
+  </pattern>
+  <pattern id="gravel" width="30" height="30" patternUnits="userSpaceOnUse">
+    <rect width="30" height="30" fill="#e4d8bf"/><circle cx="8" cy="8" r="6" fill="#b9a780"/><circle cx="22" cy="22" r="6" fill="#a8966f"/>
+  </pattern>
+  <pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse">
+    <rect width="10" height="10" fill="#fff"/><path d="M0,0 L10,10 M10,0 L0,10" stroke="#555" stroke-width="0.6"/>
+  </pattern>
+  <pattern id="ground" width="8" height="8" patternUnits="userSpaceOnUse">
+    <path d="M0,8 L8,0" stroke="#666" stroke-width="1"/>
+  </pattern>
+  <marker id="arw" markerWidth="8" markerHeight="8" refX="0" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M8,0 L0,4 L8,8" fill="none" stroke="#444" stroke-width="1"/></marker>
+  <marker id="aG" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#1f8a3c"/></marker>
+  <marker id="aB" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#1f5fa8"/></marker>
+
+  <!-- 符號單位 mm，y 軸向上 -->
+  <g id="bv"><path d="M-36,-22 L36,22 L36,-22 L-36,22 Z" fill="#fff" stroke-width="1.8"/></g>
+  <g id="sv"><path d="M-26,-17 L26,17 L26,-17 L-26,17 Z" fill="#fff" stroke-width="1.6"/><path d="M0,0 V34 M-18,34 H18" fill="none" stroke-width="1.6"/></g>
+  <g id="nv"><path d="M-36,-22 L36,22 L36,-22 L-36,22 Z" fill="#fff" stroke-width="1.8"/><path d="M0,0 V-45 M-20,-45 H20" fill="none" stroke-width="1.8"/></g>
+  <g id="qc"><rect x="-26" y="-13" width="52" height="26" fill="#fff" stroke="#111" stroke-width="1.5"/><path d="M-9,-13 V13 M9,-13 V13" stroke="#111" stroke-width="1"/></g>
+  <g id="tee"><rect x="-32" y="-18" width="64" height="36" fill="#fff" stroke="#111" stroke-width="1.6"/></g>
+  <g id="fl"><rect x="-115" y="-15" width="230" height="30" fill="#fff" stroke="#111" stroke-width="1.6"/><rect x="-108" y="-4" width="216" height="8" fill="url(#mesh)" stroke="#111" stroke-width="0.8"/>
+    <path d="M-95,-24 V24 M95,-24 V24" stroke="#111" stroke-width="2.5"/></g>
+  <!-- 煞車萬向輪 3"（總高 100） -->
+  <g id="caster">
+    <rect x="-38" y="92" width="76" height="8" fill="#666"/>
+    <path d="M-22,92 L-22,45 M22,92 L22,45" stroke="#444" stroke-width="2.5"/>
+    <circle cx="0" cy="37.5" r="37.5" fill="#2f2f2f"/><circle cx="0" cy="37.5" r="12" fill="#aaa"/>
+    <rect x="22" y="62" width="30" height="10" fill="#c0392b"/>
+  </g>
+
+  <!-- 法蘭組：下 hub + 法蘭面 + 濾網墊片 + 法蘭面 + 上 hub（原點 = 下 hub 底，高 130） -->
+  <g id="flAsm">
+    <rect x="-70" y="0" width="140" height="40" fill="#fff" stroke="#111" stroke-width="1.2"/>
+    <rect x="-105" y="40" width="210" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="-105" y="62" width="210" height="6" fill="url(#mesh)" stroke="#111" stroke-width="0.8"/>
+    <rect x="-105" y="68" width="210" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="-70" y="90" width="140" height="40" fill="#fff" stroke="#111" stroke-width="1.2"/>
+    <path d="M-88,32 V98 M88,32 V98" stroke="#111" stroke-width="2.5"/>
+  </g>
+  <!-- 柱端：4" 短管 + 4"×2" 大小頭 + 2" 短管 + 2" 異徑三通（原點 = 三通中心，側出往 -x） -->
+  <g id="redTee">
+    <rect x="-57" y="170" width="114" height="15" fill="#fff" stroke="#111" stroke-width="1.2"/>
+    <path d="M-30,70 L30,70 L57,170 L-57,170 Z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <rect x="-30" y="55" width="60" height="15" fill="#fff" stroke="#111" stroke-width="1.2"/>
+    <rect x="-33" y="-55" width="66" height="110" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <rect x="-60" y="-15" width="27" height="30" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  </g>
+  <!-- 吸附柱本體：底三通 h270 → 頂三通 h1706 → 排氣閥頂 h1851 -->
+  <g id="colBody">
+    <rect x="-57" y="523" width="114" height="930" fill="#eaf5fc" stroke="#111" stroke-width="1.6"/>
+    <rect x="-55" y="523" width="110" height="30" fill="url(#gravel)"/>
+    <rect x="-55" y="553" width="110" height="600" fill="url(#carbon)"/>
+    <path d="M-50,1153 H50" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="4 3"/>
+    <use href="#flAsm" y="455"/>
+    <use href="#flAsm" transform="translate(0,1521) scale(1,-1)"/>
+    <use href="#redTee" y="270"/>
+    <use href="#redTee" transform="translate(0,1706) scale(1,-1)"/>
+    <rect x="-35" y="180" width="70" height="35" rx="6" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <rect x="-28" y="1761" width="56" height="30" rx="5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <rect x="-22" y="1791" width="44" height="60" fill="#fff" stroke="#1f5fa8" stroke-width="1.6"/>
+    <path class="b" d="M0,1851 V1900" marker-end="url(#aB)"/>
+  </g>
+
+  <!-- 前視圖單柱配管（全部集中柱左側）-->
+  <g id="colF">
+    <path class="b" d="M-175,320 V1706 H-150"/>
+    <path class="b" d="M-175,860 H-135 V285"/>
+    <path class="k" d="M-60,270 H-120 M-60,1706 H-120"/>
+    <path class="g" d="M-135,255 V150"/>
+    <path class="g" d="M-135,1721 V1790 H-215 V150"/>
+    <path d="M-224,1020 L-206,1020 L-215,1000 Z" fill="#1f8a3c"/>
+    <path class="r" d="M35,197 H100 M-75,1691 V1625"/>
+    <use href="#colBody"/>
+    <rect x="-150" y="255" width="30" height="30" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="-150" y="1691" width="30" height="30" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <use href="#qc" transform="translate(-97,270) rotate(90)"/>
+    <use href="#qc" transform="translate(-97,1706) rotate(90)"/>
+    <use href="#tee" transform="translate(-175,860)"/>
+    <path d="M-193,770 L-157,770 L-164,520 L-186,520 Z" fill="#f2f7fc" stroke="#111" stroke-width="1.6"/>
+    <path d="M-183,600 L-167,600 L-175,625 Z" fill="#111"/>
+    <use href="#nv" transform="translate(-175,450) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(-175,1600) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(-215,1450) rotate(90)" stroke="#1f8a3c"/>
+    <use href="#bv" transform="translate(-135,600) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(-135,200) rotate(90)" stroke="#1f8a3c"/>
+    <use href="#sv" x="68" y="197" stroke="#b0204a"/>
+    <use href="#sv" transform="translate(-75,1650) rotate(90)" stroke="#b0204a"/>
+    <circle cx="-175" cy="320" r="13" fill="#1f5fa8"/>
+    <circle cx="-135" cy="150" r="13" fill="#1f8a3c"/>
+    <circle cx="-215" cy="150" r="13" fill="#1f8a3c"/>
+  </g>
+</defs>
+
+<rect width="1680" height="1188" fill="#fff"/>
+<rect x="18" y="18" width="1644" height="1152" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="28" y="28" width="1624" height="1132" fill="none" stroke="#111" stroke-width="1"/>
+
+<!-- ================= 前視圖 (x0=120px, 地面 y=1000px, 0.36 px/mm) ================= -->
+<g transform="translate(120,1000) scale(0.36,-0.36)">
+  <rect x="-220" y="-25" width="1580" height="25" fill="url(#ground)"/>
+  <path d="M-220,0 H1360" stroke="#111" stroke-width="1.5"/>
+  <!-- 腳架 L40×40×4 -->
+  <rect class="st" x="0" y="700" width="1200" height="40"/>
+  <rect class="st" x="0" y="1300" width="1200" height="40"/>
+  <rect class="st" x="0" y="100" width="1200" height="40"/>
+  <rect class="st" x="0" y="1460" width="1200" height="40"/>
+  <rect class="st" x="0" y="100" width="40" height="1400"/>
+  <rect class="st" x="1160" y="100" width="40" height="1400"/>
+  <use href="#caster" x="20"/>
+  <use href="#caster" x="1180"/>
+  <!-- 後側：Y型過濾器、泵浦、供水主管（虛線為隱藏） -->
+  <path class="b" d="M-220,220 H0"/>
+  <path d="M-220,220 H-170" stroke="#1f5fa8" stroke-width="2.5" marker-end="url(#aB)"/>
+  <rect x="-210" y="200" width="30" height="40" fill="#1f5fa8"/>
+  <use href="#bv" x="-100" y="220" stroke="#1f5fa8"/>
+  <path class="b hid" d="M0,220 H440"/>
+  <rect x="120" y="200" width="80" height="40" fill="#fff" stroke="#1f5fa8" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <rect x="440" y="140" width="140" height="150" fill="#fff" stroke="#1f5fa8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <path class="b hid" d="M560,290 V320 M85,320 H805"/>
+  <!-- 排水匯流管 -->
+  <path class="g" d="M845,150 H-200" marker-end="url(#aG)"/>
+  <rect x="-200" y="130" width="30" height="40" fill="#1f8a3c"/>
+  <use href="#colF" x="260"/>
+  <use href="#colF" x="620"/>
+  <use href="#colF" x="980"/>
+  <g class="dim">
+    <path d="M0,-110 H1200" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M0,-30 V-130 M1200,-30 V-130"/>
+    <path d="M260,1960 H620 M620,1960 H980" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M260,1920 V1990 M620,1920 V1990 M980,1920 V1990"/>
+    <path d="M1260,0 V1500" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M1210,1500 H1280"/>
+    <path d="M1330,0 V1851" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M1020,1851 H1350"/>
+  </g>
+</g>
+<text x="450" y="1054" class="dt m">1200（腳架寬）</text>
+<text x="278" y="290" class="dt m">360</text>
+<text x="408" y="290" class="dt m">360</text>
+<text transform="translate(567,730) rotate(-90)" class="dt m">1500（含輪）</text>
+<text transform="translate(593,680) rotate(-90)" class="dt m">≈1850（總高，&lt; 2000）</text>
+<text x="236" y="346" class="t" font-weight="bold">C-A</text>
+<text x="366" y="346" class="t" font-weight="bold">C-B</text>
+<text x="495" y="346" class="t" font-weight="bold">C-C</text>
+<text transform="translate(218,693) rotate(-90)" class="s m" fill="#fff">GAC 床高 600</text>
+<text transform="translate(347,693) rotate(-90)" class="s m" fill="#fff">GAC 床高 600</text>
+<text transform="translate(477,693) rotate(-90)" class="s m" fill="#fff">GAC 床高 600</text>
+<text transform="translate(218,531) rotate(-90)" class="s m">膨脹空間 300</text>
+<text transform="translate(347,531) rotate(-90)" class="s m">膨脹空間 300</text>
+<text transform="translate(477,531) rotate(-90)" class="s m">膨脹空間 300</text>
+<text x="40" y="914" class="s" fill="#1f5fa8">進水軟管→</text>
+<text x="34" y="960" class="s" fill="#1f8a3c">←排水軟管</text>
+<text x="110" y="1058" class="th">前視圖 FRONT VIEW</text>
+
+<g class="bl">
+  <line x1="50" y1="345" x2="206" y2="344"/><circle cx="40" cy="345" r="10"/><text x="40" y="349">8</text>
+  <line x1="50" y1="420" x2="144" y2="424"/><circle cx="40" cy="420" r="10"/><text x="40" y="424">6</text>
+  <line x1="50" y1="470" x2="198" y2="428"/><circle cx="40" cy="470" r="10"/><text x="40" y="474">3</text>
+  <line x1="50" y1="630" x2="193" y2="640"/><circle cx="40" cy="630" r="10"/><text x="40" y="634">1</text>
+  <line x1="50" y1="760" x2="144" y2="766"/><circle cx="40" cy="760" r="10"/><text x="40" y="764">4</text>
+  <line x1="50" y1="815" x2="143" y2="838"/><circle cx="40" cy="815" r="10"/><text x="40" y="819">5</text>
+  <line x1="50" y1="850" x2="176" y2="818"/><circle cx="40" cy="850" r="10"/><text x="40" y="854">2</text>
+  <line x1="50" y1="882" x2="249" y2="929"/><circle cx="40" cy="882" r="10"/><text x="40" y="886">7</text>
+  <line x1="304" y1="1009" x2="304" y2="922"/><circle cx="304" cy="1018" r="9"/><text x="304" y="1022">9</text>
+  <line x1="182" y1="1009" x2="182" y2="924"/><circle cx="182" cy="1018" r="9"/><text x="182" y="1022">10</text>
+  <line x1="545" y1="1009" x2="545" y2="940"/><circle cx="545" cy="1018" r="9"/><text x="545" y="1022">11</text>
+  <line x1="78" y1="1009" x2="78" y2="944"/><circle cx="78" cy="1018" r="9"/><text x="78" y="1022">12</text>
+  <line x1="333" y1="1009" x2="322" y2="890"/><circle cx="340" cy="1018" r="9"/><text x="340" y="1022">13</text>
+  <line x1="127" y1="1009" x2="127" y2="992"/><circle cx="127" cy="1018" r="9"/><text x="127" y="1022">14</text>
+</g>
+
+<!-- ================= 右側視圖 (x0=680px) ================= -->
+<g transform="translate(680,1000) scale(0.36,-0.36)">
+  <rect x="-60" y="-25" width="620" height="25" fill="url(#ground)"/>
+  <path d="M-60,0 H560" stroke="#111" stroke-width="1.5"/>
+  <rect class="st" x="0" y="700" width="500" height="40"/>
+  <rect class="st" x="0" y="1300" width="500" height="40"/>
+  <rect class="st" x="0" y="100" width="500" height="40"/>
+  <rect class="st" x="0" y="1460" width="500" height="40"/>
+  <rect class="st" x="0" y="100" width="40" height="1400"/>
+  <rect class="st" x="460" y="100" width="40" height="1400"/>
+  <rect x="237" y="700" width="40" height="40" fill="#777"/><rect x="237" y="1300" width="40" height="40" fill="#777"/>
+  <use href="#caster" x="20"/>
+  <use href="#caster" x="480"/>
+  <rect x="300" y="140" width="160" height="150" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="1.6"/>
+  <circle cx="420" cy="220" r="20" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+  <path class="b" d="M420,320 H180"/>
+  <circle cx="420" cy="320" r="20" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+  <use href="#colBody" x="180"/>
+  <circle cx="180" cy="150" r="24" fill="#fff" stroke="#1f8a3c" stroke-width="2"/>
+  <path d="M123,710 H237 M123,1310 H237" stroke="#111" stroke-width="3"/>
+  <g class="dim">
+    <path d="M0,-110 H500" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M0,-30 V-130 M500,-30 V-130"/>
+    <path d="M0,2000 H180 M180,2000 H420" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M0,1500 V2030 M180,1980 V2030 M420,340 V2030"/>
+  </g>
+</g>
+<text x="770" y="1034" class="dt m">500（腳架深）</text>
+<text x="712" y="276" class="dt m">180</text>
+<text x="788" y="276" class="dt m">240</text>
+<text x="842" y="874" class="s">供水主管</text>
+<text x="822" y="918" class="s">P-01</text>
+<text x="738" y="958" class="s" fill="#1f8a3c">排水</text>
+<text x="770" y="740" class="s">U型管夾</text>
+<text x="770" y="518" class="s">U型管夾</text>
+<text x="690" y="1056" class="th">右側視圖 RIGHT VIEW</text>
+
+<!-- ================= 上視圖 (x0=120, 前緣 y=300px) ================= -->
+<g transform="translate(120,250) scale(0.36,-0.36)">
+  <rect class="st" x="0" y="0" width="1200" height="40"/>
+  <rect class="st" x="0" y="460" width="1200" height="40"/>
+  <rect class="st" x="0" y="0" width="40" height="500"/>
+  <rect class="st" x="1160" y="0" width="40" height="500"/>
+  <rect x="40" y="237" width="1120" height="40" fill="#e6e8ea" stroke="#777" stroke-width="0.8"/>
+  <path class="g hid" d="M-200,180 H845"/>
+  <path class="b" d="M-220,420 H440"/>
+  <use href="#bv" x="-100" y="420" stroke="#1f5fa8"/>
+  <rect x="120" y="400" width="80" height="40" fill="#fff" stroke="#1f5fa8" stroke-width="1.5"/>
+  <rect x="440" y="300" width="140" height="160" fill="#fff" stroke="#1f5fa8" stroke-width="1.5"/>
+  <path class="b" d="M85,420 H805"/>
+  <g id="colT">
+    <path class="b" d="M85,420 V180 H200"/>
+    
+    <circle cx="260" cy="180" r="115" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <circle cx="260" cy="180" r="57" fill="#eaf5fc" stroke="#111" stroke-width="1.5"/>
+    <rect x="238" y="158" width="44" height="44" fill="#fff" stroke="#1f5fa8" stroke-width="1.5"/>
+    <rect x="147" y="167" width="26" height="26" fill="#fff" stroke="#111" stroke-width="1.2"/>
+    
+    <circle cx="85" cy="180" r="18" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+    <circle cx="125" cy="180" r="11" fill="#1f5fa8"/>
+    <circle cx="45" cy="180" r="14" fill="#fff" stroke="#1f8a3c" stroke-width="2"/>
+  </g>
+  <use href="#colT" x="360"/>
+  <use href="#colT" x="720"/>
+  <g class="dim">
+    <path d="M1260,0 V500" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <path d="M1210,0 H1280 M1210,500 H1280"/>
+  </g>
+</g>
+<text x="214" y="62" class="t m" font-weight="bold">C-A 品牌A</text>
+<text x="343" y="62" class="t m" font-weight="bold">C-B 品牌B</text>
+<text x="473" y="62" class="t m" font-weight="bold">C-C 品牌C</text>
+<text transform="translate(580,160) rotate(-90)" class="dt m">500</text>
+<text x="40" y="48" class="th">上視圖 TOP VIEW</text>
+<text x="40" y="92" class="s" fill="#1f5fa8">進水</text>
+<text x="40" y="180" class="s" fill="#1f8a3c">排水(下層)</text>
+<text x="292" y="130" class="s" fill="#1f5fa8">P-01</text>
+
+<!-- ================= 詳圖 A ================= -->
+<text x="604" y="50" font-size="14" font-weight="bold" fill="#111">詳圖 A　柱底接管（柱頂對稱）</text>
+<text x="604" y="67" class="s" fill="#555">大小頭 + 異徑三通側出 + 橫向油令</text>
+<g transform="translate(720,380) scale(0.5,-0.5)">
+  <path d="M0,170 V610" stroke="#888" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+  <rect x="-57" y="523" width="114" height="77" fill="#eaf5fc" stroke="#111" stroke-width="1.4"/>
+  <rect x="-55" y="523" width="110" height="30" fill="url(#gravel)"/>
+  <rect x="-55" y="553" width="110" height="47" fill="url(#carbon)"/>
+  <path d="M-62,598 L-30,606 L0,594 L30,606 L62,598" fill="none" stroke="#111" stroke-width="1"/>
+  <use href="#flAsm" y="455"/>
+  <use href="#redTee" y="270"/>
+  <rect x="-35" y="180" width="70" height="35" rx="6" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <path class="k" d="M-60,270 H-120"/>
+  <path class="b" d="M-135,285 V335"/>
+  <path class="g" d="M-135,255 V205"/>
+  <rect x="-150" y="255" width="30" height="30" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  <use href="#qc" transform="translate(-92,270) rotate(90)"/>
+  <path class="r" d="M35,197 H100"/>
+  <use href="#sv" x="68" y="197" stroke="#b0204a"/>
+</g>
+<g class="s">
+  <path d="M749,90 L790,90 M773,127 L790,118 M743,180 L790,160 M737,235 L790,230 M770,282 L790,272" stroke="#444" stroke-width="0.7" fill="none"/>
+  <text x="794" y="94">4" 透明PVC管</text>
+  <text x="794" y="122">法蘭 ×2 + 濾網</text>
+  <text x="794" y="164">4"×2" 大小頭</text>
+  <text x="794" y="234">2" 異徑三通</text>
+  <text x="794" y="276">管帽：排空/取樣</text>
+  <text x="674" y="226" class="s m">油令</text>
+  <text x="640" y="210" class="s e" fill="#1f5fa8">↑下進水閥</text>
+  <text x="640" y="290" class="s e" fill="#1f8a3c">↓下出水閥</text>
+</g>
+
+<!-- ================= 右側表格 ================= -->
+<g transform="translate(920,44)">
+  <rect x="0" y="0" width="725" height="232" fill="#fff" stroke="#111" stroke-width="1.2"/>
+  <rect x="0" y="0" width="725" height="28" fill="#f1f1f1" stroke="#111" stroke-width="1.2"/>
+  <text x="362" y="20" class="m" font-size="15" font-weight="bold">一、吸附柱設計計算（EBCT = 床體積 V ÷ 流量 Q）</text>
+  <g class="tbl">
+    <text x="10" y="48">4" 透明 PVC（OD 114 / ID ≈ 102 mm）→ A = 81.7 cm²；GAC 床高 0.6 m（約 2/3 管高）→ V ≈ 4.9 L（床高/管徑 ≈ 5.9）</text>
+    <text x="10" y="66">GAC 約 2.2 ~ 2.5 kg / 柱；管長約 1000 mm（含兩端承插）＝ 承托層 30 + 碳床 600 + 膨脹空間 300（50%）</text>
+  </g>
+  <g transform="translate(10,78)" class="tbl">
+    <rect x="0" y="0" width="705" height="22" fill="#e8eef5" stroke="#999"/>
+    <text x="70" y="16" class="m" font-weight="bold">EBCT</text>
+    <text x="215" y="16" class="m" font-weight="bold">每柱流量 Q</text>
+    <text x="370" y="16" class="m" font-weight="bold">空塔流速 LV</text>
+    <text x="555" y="16" class="m" font-weight="bold">3 柱總流量</text>
+    <rect x="0" y="22" width="705" height="20" fill="#fff" stroke="#ddd"/>
+    <text x="70" y="37" class="m">10 min</text><text x="215" y="37" class="m">0.49 L/min（29 L/h）</text><text x="370" y="37" class="m">3.6 m/h</text><text x="555" y="37" class="m">1.5 L/min（88 L/h）</text>
+    <rect x="0" y="42" width="705" height="20" fill="#fafafa" stroke="#ddd"/>
+    <text x="70" y="57" class="m">15 min</text><text x="215" y="57" class="m">0.33 L/min（20 L/h）</text><text x="370" y="57" class="m">2.4 m/h</text><text x="555" y="57" class="m">0.98 L/min（59 L/h）</text>
+    <rect x="0" y="62" width="705" height="20" fill="#fff" stroke="#ddd"/>
+    <text x="70" y="77" class="m">20 min</text><text x="215" y="77" class="m">0.25 L/min（15 L/h）</text><text x="370" y="77" class="m">1.8 m/h</text><text x="555" y="77" class="m">0.74 L/min（44 L/h）</text>
+    <rect x="0" y="82" width="705" height="20" fill="#fafafa" stroke="#ddd"/>
+    <text x="70" y="97" class="m">30 min</text><text x="215" y="97" class="m">0.16 L/min（9.8 L/h）</text><text x="370" y="97" class="m">1.2 m/h</text><text x="555" y="97" class="m">0.49 L/min（29 L/h）</text>
+  </g>
+  <g class="tbl">
+    <text x="10" y="202">※ 床高 600 mm；流量計量程改選 2.5 ~ 25 L/h，低流量誤差較小；調整流量後約等 2 倍 EBCT 再取樣。</text>
+    <text x="10" y="220">※ 仍維持 4" 管徑：3" 管同床高僅 2.9 L，EBCT 30 min 時流量 &lt; 0.1 L/min，太小難以穩定控制。</text>
+  </g>
+</g>
+
+<g transform="translate(920,288)">
+  <rect x="0" y="0" width="725" height="462" fill="#fff" stroke="#111" stroke-width="1.2"/>
+  <rect x="0" y="0" width="725" height="28" fill="#f1f1f1" stroke="#111" stroke-width="1.2"/>
+  <text x="362" y="20" class="m" font-size="15" font-weight="bold">二、設備材料表（件號對應前視圖球標）</text>
+  <g class="tbl">
+    <rect x="0" y="28" width="725" height="22" fill="#e8eef5" stroke="#999"/>
+    <text x="22" y="44" class="m" font-weight="bold">件號</text><text x="50" y="44" font-weight="bold">品名</text><text x="205" y="44" font-weight="bold">規格建議</text><text x="700" y="44" class="m" font-weight="bold">數量</text>
+    <text x="22" y="70" class="m">1</text><text x="50" y="70">吸附柱（C-A~C）</text><text x="205" y="70">4" 透明 PVC 管 SCH40，L ≈ 1000 mm（含承插），耐壓 ≥ 5 kg/cm²</text><text x="700" y="70" class="m">3</text>
+    <text x="22" y="94" class="m">2</text><text x="50" y="94">法蘭 + 濾網</text><text x="205" y="94">4" PVC 插接法蘭 JIS 10K（Ø210、8-M16）每端 2 片 + SUS 濾網 + 墊片</text><text x="700" y="94" class="m">12 片</text>
+    <text x="22" y="118" class="m">3</text><text x="50" y="118">大小頭/異徑三通</text><text x="205" y="118">4"×2" 大小頭 + 2"×1/2" 異徑三通 + 2" 管帽（詳圖 A）</text><text x="700" y="118" class="m">各 6</text>
+    <text x="22" y="142" class="m">4</text><text x="50" y="142">浮子流量計 FI</text><text x="205" y="142">壓克力面板式 2.5 ~ 25 L/h，1/2"，垂直安裝下進上出</text><text x="700" y="142" class="m">3</text>
+    <text x="22" y="166" class="m">5</text><text x="50" y="166">流量調節閥 FCV</text><text x="205" y="166">1/2" PVC 或 SUS 針閥（細調用）</text><text x="700" y="166" class="m">3</text>
+    <text x="22" y="190" class="m">6</text><text x="50" y="190">球閥（進/出水）</text><text x="205" y="190">1/2" PVC 真接球閥（上進、上出、下進、下出 ×3 柱 + HV-01）</text><text x="700" y="190" class="m">13</text>
+    <text x="22" y="214" class="m">7</text><text x="50" y="214">取樣閥 SP</text><text x="205" y="214">1/4" PVC 小球閥 + 取樣嘴（SP-0、柱頂側出支管、柱底管帽）</text><text x="700" y="214" class="m">7</text>
+    <text x="22" y="238" class="m">8</text><text x="50" y="238">自動排氣閥 AAV</text><text x="205" y="238">1/2" 塑膠浮球式排氣閥（耐蝕）</text><text x="700" y="238" class="m">3</text>
+    <text x="22" y="262" class="m">9</text><text x="50" y="262">進水泵浦 P-01</text><text x="205" y="262">耐蝕磁力泵 Q 3~6 L/min @ H 8~10 m，約 1/10 HP，1φ110/220V</text><text x="700" y="262" class="m">1</text>
+    <text x="22" y="286" class="m">10</text><text x="50" y="286">Y型過濾器 YS-01</text><text x="205" y="286">1/2" PVC，濾網 40~60 mesh（可拆洗）</text><text x="700" y="286" class="m">1</text>
+    <text x="22" y="310" class="m">11</text><text x="50" y="310">腳架</text><text x="205" y="310">角鋼 L40×40×4，W1200 × D500 × H1400（不含輪），鍍鋅或環氧烤漆</text><text x="700" y="310" class="m">1 座</text>
+    <text x="205" y="328" class="s">H700 / H1300 設柱固定橫樑，4" U 型管夾加橡膠墊；底框四角焊輪座板</text>
+    <text x="22" y="352" class="m">12</text><text x="50" y="352">排水匯流管</text><text x="205" y="352">1" PVC，末端快速接頭（Camlock）接排水軟管，重力流回原系統</text><text x="700" y="352" class="m">1 式</text>
+    <text x="22" y="376" class="m">13</text><text x="50" y="376">逆止閥/壓力錶</text><text x="205" y="376">CV-01 1/2" PVC 逆止閥；PI-01 隔膜式壓力錶 0 ~ 4 kg/cm²</text><text x="700" y="376" class="m">各 1</text>
+    <text x="22" y="400" class="m">14</text><text x="50" y="400">煞車萬向輪</text><text x="205" y="400">3"（Ø75）PU 萬向輪附煞車，總高 ≈ 100 mm，單輪荷重 ≥ 60 kg</text><text x="700" y="400" class="m">4</text>
+    <text x="22" y="424" class="m">—</text><text x="50" y="424">油令/活接頭</text><text x="205" y="424">1/2" PVC 活接頭，裝於柱上下端橫向支管（不增加高度），拆柱用</text><text x="700" y="424" class="m">6</text>
+    <text x="22" y="448" class="m">—</text><text x="50" y="448">回流閥 BV-R</text><text x="205" y="448">1/2" 球閥，泵浦出口回流至進水端，避免低流量時泵浦憋壓過熱</text><text x="700" y="448" class="m">1</text>
+  </g>
+  <path d="M44,28 V462 M200,28 V462 M676,28 V462" stroke="#bbb" stroke-width="1"/>
+</g>
+
+<g transform="translate(920,762)">
+  <rect x="0" y="0" width="725" height="288" fill="#fff" stroke="#111" stroke-width="1.2"/>
+  <rect x="0" y="0" width="725" height="28" fill="#f1f1f1" stroke="#111" stroke-width="1.2"/>
+  <text x="362" y="20" class="m" font-size="15" font-weight="bold">三、配置與移動式設計建議</text>
+  <g class="tbl">
+    <text x="12" y="50">1. 總高約 1850 mm（含輪 100、至排氣閥頂）；上進/上出水閥設於柱左側立管 H1450~1600，站立可操作；整機 1.2 × 0.5 m。</text>
+    <text x="12" y="72" font-weight="bold">2. 柱端：4" 法蘭夾濾網 → 4"×2" 大小頭 → 2" 異徑三通側出 1/2"；錐段兼作配水/集水空間，減少中心偏流。</text>
+    <text x="12" y="94" font-weight="bold">3. 上下端各一顆油令（每柱 2 顆）：三通側出 → 油令 → 1/2" 三通分進/出水；鬆開油令與管夾即可整柱取下。</text>
+    <text x="12" y="116">4. 柱頂 2" 管帽/補心直接接排氣閥（最高點）；柱頂取樣設於側出支管（上進/上出皆有流動），柱底管帽兼排空與取樣。</text>
+    <text x="12" y="138">5. 常規尺寸：1/2" OD 22、2" OD 60、4" OD 114；無 2"×1/2" 異徑三通時改 2"×1" 三通 + 1"×1/2" 大小頭。</text>
+    <text x="12" y="160">6. 進水立管、下進水管、出水立管全部集中在柱左側，右側淨空；切換上進下出 / 下進上出時，另一組閥全關。</text>
+    <text x="12" y="182">7. 泵浦、過濾器、供水主管置底層後側降低重心；快速接頭 + 軟管連接現場，搬移時拆管即可推走。</text>
+    <text x="12" y="204">8. 定點後 4 輪鎖死、移動前由柱底管帽排空；運轉壓力 ≤ 1.0 kg/cm²，泵浦出口設回流閥 BV-R 與壓力錶。</text>
+    <text x="12" y="226">9. 透明管加遮光套防藻；GAC 浸水 24 h、沖洗細粉後濕式填充，三柱同粒徑、同床高並記錄重量。</text>
+    <text x="12" y="248">10. 取樣：前 3 日每日 2 次、之後每日 1 次，繪製貫穿曲線（C/C₀ vs BV）；整機滿水約 100 kg。</text>
+    <text x="12" y="270">11. 大小頭長度、法蘭厚度、承插深度各廠不同，總高為估算值，請依供應商型錄確認後再定案下料。</text>
+  </g>
+</g>
+
+<!-- ===== 標題欄 ===== -->
+<g stroke="#111" stroke-width="1.5" fill="none">
+  <rect x="760" y="1060" width="890" height="100"/>
+  <path d="M760,1092 H1650 M760,1126 H1650"/>
+  <path d="M900,1092 V1160 M1040,1092 V1160 M1420,1092 V1160"/>
+</g>
+<text x="768" y="1074" class="tb">Project</text>
+<text x="768" y="1088" class="tb">案件名稱：</text>
+<text x="840" y="1083" class="tv" font-weight="bold">工廠廢水旁通 — 活性碳品牌比較試驗（三柱並聯，移動式）</text>
+<text x="768" y="1106" class="tb">Design</text><text x="768" y="1120" class="tb">設計：</text>
+<text x="908" y="1106" class="tb">Drawn</text><text x="908" y="1120" class="tb">繪圖：</text>
+<text x="1048" y="1106" class="tb">Drawing Name</text><text x="1048" y="1120" class="tb">圖名：</text>
+<text x="1140" y="1116" class="tv">活性碳試驗架 三視圖（第三角法）</text>
+<text x="1428" y="1106" class="tb">Print date</text><text x="1428" y="1120" class="tb">日期：</text>
+<text x="1500" y="1116" class="tv">2026-12-03</text>
+<text x="768" y="1140" class="tb">Unit</text><text x="768" y="1154" class="tb">單位：</text><text x="845" y="1150" class="tv">mm</text>
+<text x="908" y="1140" class="tb">Scale</text><text x="908" y="1154" class="tb">比例：</text><text x="985" y="1150" class="tv">NTS</text>
+<text x="1048" y="1140" class="tb">Drawing NO.</text><text x="1048" y="1154" class="tb">圖號：</text><text x="1200" y="1150" class="tv" font-weight="bold">GA-01 Rev.E</text>
+<text x="1428" y="1140" class="tb">Page</text><text x="1428" y="1154" class="tb">頁次：</text><text x="1530" y="1150" class="tv">1 / 1</text>
+<text x="640" y="1140" font-size="40" font-weight="900" fill="#1f5fa8" letter-spacing="3" class="m">ACRO</text>
+</svg>

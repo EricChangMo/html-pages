@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="'Microsoft JhengHei','Noto Sans TC','PingFang TC',sans-serif">
+<style>
+  .b{fill:none;stroke:#1f5fa8;stroke-width:3}
+  .g{fill:none;stroke:#1f8a3c;stroke-width:3}
+  .k{fill:none;stroke:#111;stroke-width:3}
+  .r{fill:none;stroke:#b0204a;stroke-width:2.5}
+  .t{font-size:14px;fill:#111}
+  .s{font-size:12px;fill:#111}
+  .h{font-size:20px;font-weight:bold;fill:#111}
+  .m{text-anchor:middle}
+  .e{text-anchor:end}
+  .tb{font-size:12px;fill:#333}
+  .tv{font-size:15px;fill:#111}
+  .lb{font-size:13px;fill:#111}
+</style>
+<defs>
+  <pattern id="carbon" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#4a4a4a"/><circle cx="1.5" cy="1.5" r="1" fill="#999"/><circle cx="4.5" cy="4.5" r="1" fill="#888"/></pattern>
+  <pattern id="gravel" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e4d8bf"/><circle cx="3" cy="3" r="1.8" fill="#a8966f"/></pattern>
+  <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><path d="M0,0 L4,4 M4,0 L0,4" stroke="#444" stroke-width="0.7"/></pattern>
+  <marker id="aG" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#1f8a3c"/></marker>
+  <marker id="aB" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#1f5fa8"/></marker>
+  <g id="bv"><path d="M-10,-7 L10,7 L10,-7 L-10,7 Z" fill="#fff" stroke-width="2"/></g>
+  <g id="sv"><path d="M-9,-6 L9,6 L9,-6 L-9,6 Z" fill="#fff" stroke-width="2"/><path d="M0,0 V-12 M-6,-12 H6" fill="none" stroke-width="2"/></g>
+  <g id="nv"><path d="M-10,-7 L10,7 L10,-7 L-10,7 Z" fill="#fff" stroke-width="2"/><path d="M0,0 V-13 M-6,-13 H6" fill="none" stroke-width="2"/><path d="M-4,-7 L4,-7 L0,0 Z" stroke="none" fill="#1f5fa8"/></g>
+  <g id="cv"><path d="M-10,-8 L-10,8 L6,0 Z" fill="#fff" stroke-width="2"/><path d="M9,-10 V10 M13,-10 V10" stroke-width="2"/></g>
+  <g id="so"><path d="M0,0 L10,-6 L10,6 Z" fill="#fff" stroke-width="2"/></g>
+  <g id="un"><rect x="-7" y="-10" width="14" height="20" fill="#fff" stroke="none"/><path d="M-5,-10 V10 M5,-10 V10" stroke="#111" stroke-width="2.5"/></g>
+  <g id="qk"><rect x="-11" y="-8" width="22" height="16" fill="#fff" stroke="#111" stroke-width="2"/><path d="M0,-8 V8" stroke="#111" stroke-width="2"/></g>
+  <g id="tee"><rect x="-8" y="-8" width="16" height="16" fill="#fff" stroke="#111" stroke-width="2"/></g>
+  <g id="fl">
+    <rect x="-40" y="-9" width="80" height="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="-38" y="-2" width="76" height="4" fill="url(#mesh)" stroke="#111" stroke-width="0.8"/>
+    <rect x="-44" y="-13" width="6" height="26" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <rect x="38" y="-13" width="6" height="26" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  </g>
+  <g id="fi">
+    <path d="M-10,-50 L10,-50 L6,50 L-6,50 Z" fill="#f2f7fc" stroke="#111" stroke-width="2"/>
+    <path d="M-6,-30 H0 M-6,-10 H0 M-5,10 H0 M-5,30 H0" stroke="#111" stroke-width="1"/>
+    <path d="M-5,0 L5,0 L0,12 Z" fill="#111"/>
+  </g>
+
+  <!-- 單柱模組（x0 = 主管分支點），柱心 x=230 -->
+  <g id="mod">
+    <path class="b" d="M40,150 V780 H70 V300 H112"/>
+    <path class="b" d="M70,520 H120 V882"/>
+    <path class="k" d="M128,300 H218 M128,890 H218"/>
+    <path class="g" d="M120,292 V240 H48 A8,8 0 0 0 32,240 H10 V1020"/>
+    <path class="g" d="M120,898 V1020"/>
+    <path d="M3,690 L17,690 L10,706 Z" fill="#1f8a3c"/>
+    <path d="M113,990 L127,990 L120,1006 Z" fill="#1f8a3c"/>
+    <path class="r" d="M182,300 V262 M240,917 H290"/>
+    <!-- 吸附柱 -->
+    <path class="k" d="M230,286 V262 M230,860 V876"/>
+    <rect x="222" y="232" width="16" height="30" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+    <rect x="225" y="225" width="10" height="7" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+    <path class="b" d="M230,225 V200" marker-end="url(#aB)"/>
+    <path d="M220,314 L240,314 L258,345 L202,345 Z" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="200" y="372" width="60" height="428" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="201" y="373" width="58" height="139" fill="#eaf5fc"/>
+    <rect x="201" y="512" width="58" height="274" fill="url(#carbon)"/>
+    <rect x="201" y="786" width="58" height="13" fill="url(#gravel)"/>
+    <path d="M201,512 H259" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="4 3"/>
+    <use href="#fl" x="230" y="358"/>
+    <use href="#fl" x="230" y="814"/>
+    <path d="M202,828 L258,828 L240,860 L220,860 Z" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="218" y="286" width="24" height="28" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="218" y="876" width="24" height="28" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="220" y="904" width="20" height="22" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>
+    <!-- 管件與閥 -->
+    <use href="#tee" x="120" y="300"/>
+    <use href="#tee" x="120" y="890"/>
+    <use href="#tee" x="70" y="520"/>
+    <use href="#un" x="160" y="300"/>
+    <use href="#un" x="160" y="890"/>
+    <use href="#fi" x="70" y="630"/>
+    <use href="#nv" transform="translate(70,740) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(70,420) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(10,440) rotate(90)" stroke="#1f8a3c"/>
+    <use href="#bv" transform="translate(120,720) rotate(90)" stroke="#1f5fa8"/>
+    <use href="#bv" transform="translate(120,960) rotate(90)" stroke="#1f8a3c"/>
+    <use href="#sv" transform="translate(182,278) rotate(90)" stroke="#b0204a"/>
+    <use href="#so" transform="translate(182,258) rotate(90)" stroke="#b0204a"/>
+    <use href="#sv" x="268" y="917" stroke="#b0204a"/>
+    <use href="#so" transform="translate(300,917) rotate(180)" stroke="#b0204a"/>
+    <circle cx="40" cy="150" r="5" fill="#1f5fa8"/>
+    <circle cx="10" cy="1020" r="5" fill="#1f8a3c"/>
+    <circle cx="120" cy="1020" r="5" fill="#1f8a3c"/>
+  </g>
+</defs>
+
+<rect width="1680" height="1188" fill="#fff"/>
+<rect x="18" y="18" width="1644" height="1152" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="28" y="28" width="1624" height="1132" fill="none" stroke="#111" stroke-width="1"/>
+
+<!-- ===== 進水段 ===== -->
+<text x="40" y="118" class="t" font-weight="bold">工廠廢水旁通</text>
+<use href="#qk" x="58" y="150"/>
+<text x="58" y="178" class="s m">QC-01</text>
+<path class="b" d="M69,150 H1320"/>
+<use href="#bv" x="110" y="150" stroke="#1f5fa8"/>
+<text x="110" y="132" class="s m">HV-01</text>
+<rect x="155" y="140" width="44" height="20" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<path d="M168,160 L186,186 L197,178 L182,160" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="177" y="206" class="s m">YS-01</text>
+<circle cx="250" cy="150" r="20" fill="#fff" stroke="#1f5fa8" stroke-width="2.5"/>
+<path d="M241,139 L263,150 L241,161 Z" fill="#1f5fa8"/>
+<path d="M236,166 L229,177 H271 L264,166" fill="none" stroke="#1f5fa8" stroke-width="2"/>
+<text x="250" y="196" class="s m">P-01</text>
+<!-- 回流 -->
+<circle cx="300" cy="150" r="4.5" fill="#1f5fa8"/>
+<path class="b" d="M300,150 V240 H75" marker-end="url(#aB)"/>
+<use href="#bv" transform="translate(300,200) rotate(90)" stroke="#1f5fa8"/>
+<text x="310" y="205" class="s">BV-R</text>
+<text x="80" y="258" class="s" fill="#1f5fa8">回流至旁通源（控壓）</text>
+<path d="M345,150 V124" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="345" cy="110" r="14" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="345" y="114" class="m" font-size="10">PI</text>
+<text x="365" y="106" class="s">PI-01</text>
+<use href="#cv" x="400" y="150" stroke="#1f5fa8"/>
+<text x="400" y="180" class="s m">CV-01</text>
+<path class="r" d="M450,150 V196"/>
+<circle cx="450" cy="150" r="4" fill="#1f5fa8"/>
+<use href="#sv" transform="translate(450,176) rotate(90)" stroke="#b0204a"/>
+<use href="#so" transform="translate(450,207) rotate(-90)" stroke="#b0204a"/>
+<text x="462" y="200" class="s" fill="#b0204a">SP-0</text>
+<text x="462" y="215" class="s">原水</text><use href="#mod" x="560"/>
+<g transform="translate(560,0)">
+  <text x="230" y="192" class="s m">排氣</text>
+  <text x="244" y="250" class="s">AAV-A</text>
+  <text x="174" y="262" class="s e" fill="#b0204a">SP-A1</text>
+  <text x="160" y="322" class="s m">油令</text>
+  <text x="160" y="912" class="s m">油令</text>
+  <text x="80" y="404" class="s" fill="#1f5fa8">V-A1</text>
+  <text x="80" y="418" class="s">上進</text>
+  <text x="16" y="474" class="s" fill="#1f8a3c">V-A2</text>
+  <text x="16" y="488" class="s">上出</text>
+  <text x="128" y="718" class="s" fill="#1f5fa8">V-A3 下進</text>
+  <text x="128" y="958" class="s" fill="#1f8a3c">V-A4 下出</text>
+  <text x="80" y="612" class="s">FI-A</text>
+  <text x="80" y="760" class="s">FCV-A</text>
+  <text x="304" y="935" class="s" fill="#b0204a">SP-A2</text>
+  <text x="304" y="949" class="s">排空</text>
+  <text x="310" y="560" class="h m">C-A</text>
+  <text x="310" y="584" class="t m">活性碳柱</text>
+  <text x="310" y="606" class="t m" font-weight="bold">品牌 A</text>
+  <text x="310" y="628" class="s m">GAC 600 mm</text>
+  <text x="268" y="352" class="s">法蘭+濾網</text>
+  <text x="268" y="809" class="s">法蘭+濾網</text>
+</g><use href="#mod" x="920"/>
+<g transform="translate(920,0)">
+  <text x="230" y="192" class="s m">排氣</text>
+  <text x="244" y="250" class="s">AAV-B</text>
+  <text x="174" y="262" class="s e" fill="#b0204a">SP-B1</text>
+  <text x="160" y="322" class="s m">油令</text>
+  <text x="160" y="912" class="s m">油令</text>
+  <text x="80" y="404" class="s" fill="#1f5fa8">V-B1</text>
+  <text x="80" y="418" class="s">上進</text>
+  <text x="16" y="474" class="s" fill="#1f8a3c">V-B2</text>
+  <text x="16" y="488" class="s">上出</text>
+  <text x="128" y="718" class="s" fill="#1f5fa8">V-B3 下進</text>
+  <text x="128" y="958" class="s" fill="#1f8a3c">V-B4 下出</text>
+  <text x="80" y="612" class="s">FI-B</text>
+  <text x="80" y="760" class="s">FCV-B</text>
+  <text x="304" y="935" class="s" fill="#b0204a">SP-B2</text>
+  <text x="304" y="949" class="s">排空</text>
+  <text x="310" y="560" class="h m">C-B</text>
+  <text x="310" y="584" class="t m">活性碳柱</text>
+  <text x="310" y="606" class="t m" font-weight="bold">品牌 B</text>
+  <text x="310" y="628" class="s m">GAC 600 mm</text>
+  <text x="268" y="352" class="s">法蘭+濾網</text>
+  <text x="268" y="809" class="s">法蘭+濾網</text>
+</g><use href="#mod" x="1280"/>
+<g transform="translate(1280,0)">
+  <text x="230" y="192" class="s m">排氣</text>
+  <text x="244" y="250" class="s">AAV-C</text>
+  <text x="174" y="262" class="s e" fill="#b0204a">SP-C1</text>
+  <text x="160" y="322" class="s m">油令</text>
+  <text x="160" y="912" class="s m">油令</text>
+  <text x="80" y="404" class="s" fill="#1f5fa8">V-C1</text>
+  <text x="80" y="418" class="s">上進</text>
+  <text x="16" y="474" class="s" fill="#1f8a3c">V-C2</text>
+  <text x="16" y="488" class="s">上出</text>
+  <text x="128" y="718" class="s" fill="#1f5fa8">V-C3 下進</text>
+  <text x="128" y="958" class="s" fill="#1f8a3c">V-C4 下出</text>
+  <text x="80" y="612" class="s">FI-C</text>
+  <text x="80" y="760" class="s">FCV-C</text>
+  <text x="304" y="935" class="s" fill="#b0204a">SP-C2</text>
+  <text x="304" y="949" class="s">排空</text>
+  <text x="310" y="560" class="h m">C-C</text>
+  <text x="310" y="584" class="t m">活性碳柱</text>
+  <text x="310" y="606" class="t m" font-weight="bold">品牌 C</text>
+  <text x="310" y="628" class="s m">GAC 600 mm</text>
+  <text x="268" y="352" class="s">法蘭+濾網</text>
+  <text x="268" y="809" class="s">法蘭+濾網</text>
+</g><!-- 排水匯流 -->
+<path class="g" d="M1400,1020 H560" marker-end="url(#aG)"/>
+<use href="#qk" x="548" y="1020"/>
+<text x="548" y="1048" class="t" font-weight="bold" fill="#1f8a3c">QC-02 排水快速接頭 → 回原工廠廢水處理系統</text>
+
+<!-- 說明 -->
+<rect x="40" y="278" width="460" height="318" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<rect x="40" y="278" width="460" height="32" fill="#f1f1f1" stroke="#111" stroke-width="1.5"/>
+<text x="270" y="300" class="m" font-size="16" font-weight="bold">試驗說明與操作模式</text>
+<g class="lb">
+  <text x="52" y="332">1. 工廠廢水旁通經 HV-01、YS-01，由 P-01 加壓；</text>
+  <text x="68" y="350">BV-R 回流至旁通源，維持泵浦壓力 ≤ 1.0 kg/cm²。</text>
+  <text x="52" y="374">2. 以 FCV 調節、FI 確認三柱流量相同：</text>
+  <text x="68" y="392">EBCT 10~30 min → 每柱 0.16~0.49 L/min。</text>
+  <text x="52" y="416">3. 下流式（主要）：開 V-x1、V-x4；關 V-x2、V-x3。</text>
+  <text x="52" y="440">4. 上流式（反洗/比較）：開 V-x3、V-x2；關 V-x1、V-x4。</text>
+  <text x="52" y="464">5. SP-0 原水；SP-x1 柱頂側出支管；</text>
+  <text x="68" y="482">SP-x2 柱底管帽（兼排空）。</text>
+  <text x="52" y="506">6. 拆柱：關該柱 V-x1~x4 → 由 SP-x2 排空 →</text>
+  <text x="68" y="524">鬆開上下油令與管夾，整柱取下。</text>
+  <text x="52" y="548">7. 調整流量後約等 2 倍 EBCT 再取樣；</text>
+  <text x="68" y="566">三柱出水匯流後經 QC-02 回原處理系統。</text>
+</g>
+
+<!-- 圖例 -->
+<rect x="40" y="612" width="460" height="388" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<rect x="40" y="612" width="460" height="32" fill="#f1f1f1" stroke="#111" stroke-width="1.5"/>
+<text x="270" y="634" class="m" font-size="16" font-weight="bold">圖例</text>
+<g class="lb">
+  <use href="#bv" x="70" y="666" stroke="#1f5fa8"/><use href="#bv" x="96" y="666" stroke="#1f8a3c"/>
+  <text x="125" y="670">球閥（藍：進水　綠：出水）</text>
+  <use href="#sv" x="83" y="698" stroke="#b0204a"/><text x="125" y="702" fill="#b0204a">SP：取樣閥</text>
+  <use href="#nv" x="83" y="730" stroke="#1f5fa8"/><text x="125" y="734">FCV：流量調節閥（針閥）</text>
+  <use href="#cv" x="83" y="762" stroke="#1f5fa8"/><text x="125" y="766">CV：逆止閥</text>
+  <path d="M65,794 H101" stroke="#111" stroke-width="3"/><use href="#un" x="83" y="794"/><text x="125" y="798">油令（活接頭）</text>
+  <use href="#qk" x="83" y="826"/><text x="125" y="830">QC：快速接頭（軟管連接）</text>
+  <path d="M75,846 L91,846 L101,870 L65,870 Z" fill="#fff" stroke="#111" stroke-width="2"/><text x="125" y="862">4"×2" 大小頭 + 2" 異徑三通</text>
+  <use href="#fl" transform="translate(83,890) scale(0.45)"/><text x="125" y="894">法蘭 + 濾網</text>
+  <path d="M60,922 H106" class="b"/><text x="125" y="926" fill="#1f5fa8">藍線：進水管路</text>
+  <path d="M60,950 H106" class="g"/><text x="125" y="954" fill="#1f8a3c">綠線：出水 / 排水管路</text>
+  <path d="M60,978 H106" class="r"/><text x="125" y="982" fill="#b0204a">紅線：取樣管路</text>
+  <path d="M290,922 H312 A8,8 0 0 0 328,922 H350" class="g"/><text x="358" y="926">管線跨越（不相接）</text>
+  <circle cx="320" cy="954" r="5" fill="#111"/><text x="358" y="958">管線相接</text>
+</g>
+
+<!-- 標題欄 -->
+<g stroke="#111" stroke-width="1.5" fill="none">
+  <rect x="760" y="1060" width="890" height="100"/>
+  <path d="M760,1092 H1650 M760,1126 H1650"/>
+  <path d="M900,1092 V1160 M1040,1092 V1160 M1420,1092 V1160"/>
+</g>
+<text x="768" y="1074" class="tb">Project</text>
+<text x="768" y="1088" class="tb">案件名稱：</text>
+<text x="840" y="1083" class="tv" font-weight="bold">工廠廢水旁通 — 活性碳品牌比較試驗（三柱並聯，移動式）</text>
+<text x="768" y="1106" class="tb">Design</text><text x="768" y="1120" class="tb">設計：</text>
+<text x="908" y="1106" class="tb">Drawn</text><text x="908" y="1120" class="tb">繪圖：</text>
+<text x="1048" y="1106" class="tb">Drawing Name</text><text x="1048" y="1120" class="tb">圖名：</text>
+<text x="1140" y="1116" class="tv">活性碳試驗架 簡易 P&amp;ID</text>
+<text x="1428" y="1106" class="tb">Print date</text><text x="1428" y="1120" class="tb">日期：</text>
+<text x="1500" y="1116" class="tv">2026-12-03</text>
+<text x="768" y="1140" class="tb">Unit</text><text x="768" y="1154" class="tb">單位：</text><text x="845" y="1150" class="tv">mm</text>
+<text x="908" y="1140" class="tb">Scale</text><text x="908" y="1154" class="tb">比例：</text><text x="985" y="1150" class="tv">NTS</text>
+<text x="1048" y="1140" class="tb">Drawing NO.</text><text x="1048" y="1154" class="tb">圖號：</text><text x="1150" y="1150" class="tv" font-weight="bold">PID-02（對應 GA-01 Rev.E）</text>
+<text x="1428" y="1140" class="tb">Page</text><text x="1428" y="1154" class="tb">頁次：</text><text x="1530" y="1150" class="tv">1 / 1</text>
+<text x="640" y="1140" font-size="40" font-weight="900" fill="#1f5fa8" letter-spacing="3" class="m">ACRO</text>
+</svg>
